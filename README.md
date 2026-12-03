@@ -5,7 +5,7 @@
 
 Analytics Engineer at Localiza&Co, Latin America's leading car rental group. I build the data foundations that finance teams and AI run on: pipelines, data models, quality checks and the retrieval layer behind LLM applications.
 
-Previously built ETL/ELT pipelines with Spark and Airflow at Inter&Co, a Nasdaq-listed digital bank, including CDC ingestion over Kafka provisioned with Terraform and deployed through GitLab CI/CD. MBA in AI, Data Science and Big Data (Ibmec).
+Previously built ETL/ELT pipelines with Spark and Airflow at Inter&Co, a Nasdaq-listed digital bank, including CDC ingestion over Kafka provisioned with Terraform and deployed through GitLab CI/CD, and curated datasets on an AWS S3 data lake cataloged in AWS Glue and queried with Amazon Athena and Trino. MBA in AI, Data Science and Big Data (Ibmec).
 
 ### Featured project
 
@@ -23,6 +23,8 @@ Airflow + dbt + BigQuery medallion pipeline for Brazilian stocks, with a Gemini 
 ![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
+![AWS Glue](https://img.shields.io/badge/AWS%20Glue-8C4FFF?style=for-the-badge)
+![Amazon Athena](https://img.shields.io/badge/Amazon%20Athena-8C4FFF?style=for-the-badge)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
